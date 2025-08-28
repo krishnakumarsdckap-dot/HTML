@@ -1,0 +1,44 @@
+body {
+        background: linear-gradient(100deg, #7b2ff7, #f107a3);
+        text-align: center;
+}
+*{
+    font-family: sans-serif;
+    font-weight:100;
+    color: rgb(97, 97, 97);
+}
+table{
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 35px;
+}
+
+
+.div2 {
+    background-color: rgba(0, 0, 0, 0);
+    /* 50% transparent black background */
+    padding-top: 150px;
+    width: 70%;
+        
+}
+
+.tr1{
+    background-color: white;
+
+}
+.tr2{
+    background-color: #f6f6f6;
+}
+
+table,
+th,
+td {
+    border: 1px solid transparent;
+    border-collapse: collapse;
+    padding: 9px;
+}
+.div2 th{
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
